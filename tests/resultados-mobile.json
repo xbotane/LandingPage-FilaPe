@@ -1,0 +1,309 @@
+{
+  "url": "http://localhost:8766/",
+  "dispositivo": "mobile",
+  "fecha": "2026-11-29T00:36:21",
+  "cumplen": 60,
+  "total": 60,
+  "casos": [
+    {
+      "caso": "PA-01",
+      "resultado": "Cumple",
+      "observado": "Paso 2 de 4"
+    },
+    {
+      "caso": "PA-02",
+      "resultado": "Cumple",
+      "observado": "El DNI debe tener 8 dígitos numéricos. Ejemplo: 12345678."
+    },
+    {
+      "caso": "PA-03",
+      "resultado": "Cumple",
+      "observado": "2 trámites, 2 sedes; botón «Generar turno»"
+    },
+    {
+      "caso": "PA-04",
+      "resultado": "Cumple",
+      "observado": "Elige la sede para continuar."
+    },
+    {
+      "caso": "PA-05",
+      "resultado": "Cumple",
+      "observado": "¡Listo! Tu turno es el A-072. Estás en la posición 9, unos 23 minutos. Siguiente paso: sigue tu turno aquí; te avisaremos cuando falten pocas personas."
+    },
+    {
+      "caso": "PA-06",
+      "resultado": "Cumple",
+      "observado": "Ya tienes un turno activo para este trámite en esta sede Tu turno es el A-072, en la posición 9. No se creó otro turno. Ver mi turno"
+    },
+    {
+      "caso": "PA-07",
+      "resultado": "Cumple",
+      "observado": "FP-A072-K96R; descarga comprobante-A-072.png"
+    },
+    {
+      "caso": "PA-08",
+      "resultado": "Cumple",
+      "observado": "FP-A072-PGB3: Comprobante válido y vigente Turno A-072 · Titular: Teresa Rojas Quispe · DNI ****1236 Trámite: DNI – Renovación por caducidad Estado: En espera"
+    },
+    {
+      "caso": "PA-09",
+      "resultado": "Cumple",
+      "observado": "Posición 9 Personas antes de ti 8 Tiempo estimado 23 min"
+    },
+    {
+      "caso": "PA-10",
+      "resultado": "Cumple",
+      "observado": "El dato no está disponible en este momento. No pudimos obtener el estado de la cola. Última actualización a las 00:32:01"
+    },
+    {
+      "caso": "PA-11",
+      "resultado": "Cumple",
+      "observado": "Posición 9 → 8 resaltada; Actualizado a las 00:32:08 · se actualiza solo"
+    },
+    {
+      "caso": "PA-12",
+      "resultado": "Cumple",
+      "observado": "Sin conexión: la información puede estar desactualizada. Último dato recibido a las 00:32:09. Se actualizará c"
+    },
+    {
+      "caso": "PA-13",
+      "resultado": "Cumple",
+      "observado": "4 de 6 módulos; módulos 1 y 3"
+    },
+    {
+      "caso": "PA-14",
+      "resultado": "Cumple",
+      "observado": "4 → 3 de 6 módulos; 23 → 45 min"
+    },
+    {
+      "caso": "PA-15",
+      "resultado": "Cumple",
+      "observado": "1 aviso: FilaPe · RENIEC Sede Central – Lima · ahora Tu turno está próximo Turno A-072 en RENIEC, Sede Central – Lima: faltan 2 personas, unos 6 minutos. Acércate a la sede. Cerrar aviso"
+    },
+    {
+      "caso": "PA-16",
+      "resultado": "Cumple",
+      "observado": "0 avisos; tarjeta: «Tu turno está próximo»"
+    },
+    {
+      "caso": "PA-17",
+      "resultado": "Cumple",
+      "observado": "Turno cancelado + Generar un nuevo turno"
+    },
+    {
+      "caso": "PA-18",
+      "resultado": "Cumple",
+      "observado": "Tu turno A-072 sigue en espera en la posición 9."
+    },
+    {
+      "caso": "PA-19",
+      "resultado": "Cumple",
+      "observado": "Listo: tienes 10 minutos más para llegar. Tu nuevo tiempo estimado es de 16 minutos y conservas tu turno."
+    },
+    {
+      "caso": "PA-20",
+      "resultado": "Cumple",
+      "observado": "Ya usaste tu solicitud de más tiempo en este turno. Si no llegas cuando te llamen, tendrás 10 minutos de tolerancia antes de que el turno se marque como no presentado."
+    },
+    {
+      "caso": "PA-21",
+      "resultado": "Cumple",
+      "observado": "RENIEC «Entidad pública»; vigencia, tolerancia, cancelación"
+    },
+    {
+      "caso": "PA-22",
+      "resultado": "Cumple",
+      "observado": "Confirma que leíste las reglas de uso para generar tu turno."
+    },
+    {
+      "caso": "PA-23",
+      "resultado": "Cumple",
+      "observado": "Llegada registrada a las 00:33 La entidad sabe que estás en la sede. Dirígete al Módulo 1 (primer piso, a la izquierda)."
+    },
+    {
+      "caso": "PA-24",
+      "resultado": "Cumple",
+      "observado": "Todavía no corresponde confirmar tu llegada. Faltan 8 personas, unos 23 minutos. Te avisaremos cuando estés cerca."
+    },
+    {
+      "caso": "PA-25",
+      "resultado": "Cumple",
+      "observado": "Tu tiempo estimado cambió de 23 a 45 minutos. Motivo: el módulo 1 cerró temporalmente. Te sugerimos salir a las 00:58. Entendido Tu turno A-072 Posici"
+    },
+    {
+      "caso": "PA-26",
+      "resultado": "Cumple",
+      "observado": "Tiempo 23 → 28 min, sin aviso"
+    },
+    {
+      "caso": "PA-27",
+      "resultado": "Cumple",
+      "observado": "P-017 preferente; Al llegar, presenta: Carné CONADIS o certificado de discapacidad. Si no puedes acreditarlo"
+    },
+    {
+      "caso": "PA-28",
+      "resultado": "Cumple",
+      "observado": "A-072 regular, sin datos adicionales"
+    },
+    {
+      "caso": "PA-29",
+      "resultado": "Cumple",
+      "observado": "Etiqueta con texto e ícono; 3 min «Ya considera la cola preferente»; comprobante con la condición"
+    },
+    {
+      "caso": "PA-30",
+      "resultado": "Cumple",
+      "observado": "Este trámite no admite atención preferente en esta sede El examen práctico se rinde en el orden de inscripción del circuito, por s"
+    },
+    {
+      "caso": "PA-31",
+      "resultado": "Cumple",
+      "observado": "4 condiciones con 4 documentos"
+    },
+    {
+      "caso": "PA-32",
+      "resultado": "Cumple",
+      "observado": "Al llegar, presenta: Carné de control prenatal. El personal confirmará tu prioridad cuando te llame. Si no pue"
+    },
+    {
+      "caso": "PA-33",
+      "resultado": "Cumple",
+      "observado": "Prioridad confirmada para el turno P-015. Se mantiene en la cola preferente."
+    },
+    {
+      "caso": "PA-34",
+      "resultado": "Cumple",
+      "observado": "El turno P-015 pasó a la cola regular en la posición 5, según su hora de registro (09:53)."
+    },
+    {
+      "caso": "PA-35",
+      "resultado": "Cumple",
+      "observado": "Paso 1 de 4 → Paso 2 de 4 → Paso 3 de 4 → Paso 4 de 4 → turno generado"
+    },
+    {
+      "caso": "PA-36",
+      "resultado": "Cumple",
+      "observado": "Paso 2 con SUNAT, «Clave SOL» y la sede elegida"
+    },
+    {
+      "caso": "PA-37",
+      "resultado": "Cumple",
+      "observado": "Texto 16 → 20 → 24 px; desplazamiento horizontal máximo 0 px"
+    },
+    {
+      "caso": "PA-38",
+      "resultado": "Cumple",
+      "observado": "Al volver: data-texto=150"
+    },
+    {
+      "caso": "PA-39",
+      "resultado": "Cumple",
+      "observado": "Andrés Espinoza quedó autorizado. Le enviamos un aviso al 9** *** 210. Tus turnos siguen a tu nombre."
+    },
+    {
+      "caso": "PA-40",
+      "resultado": "Cumple",
+      "observado": "No se realizó la vinculación. Corrige el dato marcado. · El DNI debe tener 8 dígitos numéricos."
+    },
+    {
+      "caso": "PA-41",
+      "resultado": "Cumple",
+      "observado": "Turno A-072 generado a nombre de Teresa Rojas Quispe. Ambos pueden ver el turno y recibir ; comprobante: gestionado por Andrés Espinoza (Hijo)"
+    },
+    {
+      "caso": "PA-42",
+      "resultado": "Cumple",
+      "observado": "No tienes autorización para ver estos turnos Solo puedes ver los turnos de las personas que te autorizaron. Pídele a la "
+    },
+    {
+      "caso": "PA-43",
+      "resultado": "Cumple",
+      "observado": "Faltan 8 personas, unos 23 minutos. Te recomendamos salir ahora hacia la sede."
+    },
+    {
+      "caso": "PA-44",
+      "resultado": "Cumple",
+      "observado": "Es tu turno: acércate al módulo indicado. Ve al Módulo 1, primer piso, a la izquierda."
+    },
+    {
+      "caso": "PA-45",
+      "resultado": "Cumple",
+      "observado": "Sede Central – Lima · Módulo 3 – DNI y renovaciones"
+    },
+    {
+      "caso": "PA-46",
+      "resultado": "Cumple",
+      "observado": "Usuario o contraseña incorrectos Revisa tus datos e inténtalo otra vez. / Acceso bloqueado temporalmente Por seguridad, el acceso se bloqueó por 15 minutos (hasta las 00:49)."
+    },
+    {
+      "caso": "PA-47",
+      "resultado": "Cumple",
+      "observado": "En espera 11, en atención 2, atendidos 112; 3 grupos; En línea · actualizado a las 00:34:40"
+    },
+    {
+      "caso": "PA-48",
+      "resultado": "Cumple",
+      "observado": "Sin turnos en espera · Atendidos hoy: 112"
+    },
+    {
+      "caso": "PA-49",
+      "resultado": "Cumple",
+      "observado": "Llamaste al turno P-015 (preferente). Se le notificó que se acerque al Módulo 3."
+    },
+    {
+      "caso": "PA-50",
+      "resultado": "Cumple",
+      "observado": "La cola está vacía: no hay turnos en espera para tu módulo."
+    },
+    {
+      "caso": "PA-51",
+      "resultado": "Cumple",
+      "observado": "Comprobante válido y vigente Turno A-063 · Titular: Rosa Huamán · DNI ****7788 Trámite: DNI – Renovación por caducidad Estado: En "
+    },
+    {
+      "caso": "PA-52",
+      "resultado": "Cumple",
+      "observado": "El comprobante no es válido El código FP-Z999-0000 no corresponde a ningún turno vigente. Pide al ciudadano que revise su comproba"
+    },
+    {
+      "caso": "PA-53",
+      "resultado": "Cumple",
+      "observado": "El turno P-015 quedó registrado como no presentado y se le avisó. Se llamó al turno A-063 y se le notificó que se acerque al Módulo 3."
+    },
+    {
+      "caso": "PA-54",
+      "resultado": "Cumple",
+      "observado": "Aún no vence la tolerancia de 10 minutos. Podrás marcar la ausencia en 60 s (tiempo acelerado de la demostraci"
+    },
+    {
+      "caso": "PA-55",
+      "resultado": "Cumple",
+      "observado": "Llamado al Módulo 1 (módulos de DNI: 1 a 3)"
+    },
+    {
+      "caso": "PA-56",
+      "resultado": "Cumple",
+      "observado": "El turno P-015 se reasignó al Módulo 1 y se notificó al ciudadano."
+    },
+    {
+      "caso": "PA-57",
+      "resultado": "Cumple",
+      "observado": "P-015 se llamó antes que A-063 a A-066; fila «acredita: Carné CONADIS…»"
+    },
+    {
+      "caso": "PA-58",
+      "resultado": "Cumple",
+      "observado": "Llamaste al turno A-063. Se le notificó que se acerque al Módulo 3."
+    },
+    {
+      "caso": "PA-59",
+      "resultado": "Cumple",
+      "observado": "Copia local de la cola: 8 turnos · guardada a las 00:36:19. Llamaste al turno P-015 (preferente) en modo contingencia (por sincronizar). El "
+    },
+    {
+      "caso": "PA-60",
+      "resultado": "Cumple",
+      "observado": "Botón visible e inactivo: «Disponible solo si se pierde la conexión.»"
+    }
+  ]
+}
